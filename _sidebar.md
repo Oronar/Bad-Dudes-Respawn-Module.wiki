@@ -1,3 +1,4 @@
+* [Home](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki)
 * [Basic Setup](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Basic-Setup)
 * [Object Location Respawn (aka Box of Dudes](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Object-Location-Respawn-(aka-Box-Respawn))
 * [Object Action Respawn (aka Flag Respawn)](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Object-Action-Respawn-(aka-Flag-Respawn))
