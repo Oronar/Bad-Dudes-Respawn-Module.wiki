@@ -6,4 +6,4 @@ An alternative configuration where players will respawn near the location of an 
 3. Set the object's `Variable Name` to the value indicated by the `respawnMarkerName` configuration value in `Description.ext`. By default this value is `bdrm_respawn`.
 
 ## Configuration
-1. Follow the steps for [Configuration in Basic Setup](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Basic-Setup#configuration)
+1. Follow the steps for [Configuration in Basic Setup](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Basic-Setup#configuration).
