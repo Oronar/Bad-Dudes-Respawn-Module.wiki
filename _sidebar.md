@@ -5,4 +5,5 @@
 * [Enter Vehicle Type Respawn (aka Dude Tube)](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Enter-Vehicle-Type-Respawn-(aka-Dude-Tube))
 * [ACE Tagging Respawn](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/ACE-Tagging-Respawn)
 * [Parachute Respawn](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Parachute-Respawn)
+* [Vehicle Respawn](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Vehicle-Respawn)
 * [Configuration](https://github.com/Oronar/Bad-Dudes-Respawn-Module/wiki/Configuration)
